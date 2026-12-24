@@ -13,7 +13,7 @@
   "poster": null,
   "backdrop": null,
   "external_url": null,
-  "updated_at": "2026-11-25T18:09:48.685786200+00:00",
+  "updated_at": "2026-12-24T18:52:37.483583100+00:00",
   "items": [
     {
       "type": "series",
@@ -68,7 +68,7 @@
           ],
           "year": 2008,
           "season_number": 1,
-          "torrent": "torrents/63cc98d6-d337-450f-af8c-9bdda66123ef.torrent",
+          "torrent": "torrents/42702177-d95d-44bf-8f42-9824f690dc7f.torrent",
           "episodes": []
         },
         {
@@ -94,7 +94,7 @@
           ],
           "year": 2009,
           "season_number": 2,
-          "torrent": "torrents/f58c6a78-8046-4938-973a-3e05a531aedf.torrent",
+          "torrent": "torrents/3388074e-0024-4cdb-89fb-eb76f763bf76.torrent",
           "episodes": []
         },
         {
@@ -120,7 +120,7 @@
           ],
           "year": 2010,
           "season_number": 3,
-          "torrent": "torrents/7ff94f1e-f67e-400f-b9bf-486cd53d7837.torrent",
+          "torrent": "torrents/bcdc3665-1afe-4973-a51a-e324db66739a.torrent",
           "episodes": []
         },
         {
@@ -146,7 +146,7 @@
           ],
           "year": 2011,
           "season_number": 4,
-          "torrent": "torrents/6d740e70-2e6a-4259-a7e8-bb90b7c19b19.torrent",
+          "torrent": "torrents/bde09bc5-2622-4c2e-908d-3f6eef54a909.torrent",
           "episodes": []
         },
         {
@@ -172,7 +172,7 @@
           ],
           "year": 2013,
           "season_number": 5,
-          "torrent": "torrents/70ac6f6d-d863-4d87-a40a-26a411b49f0b.torrent",
+          "torrent": "torrents/da4c3785-f612-48c7-bd9c-d4d4ae0dc531.torrent",
           "episodes": []
         }
       ]
@@ -230,7 +230,7 @@
           ],
           "year": 2023,
           "season_number": 1,
-          "torrent": "torrents/8f567369-cc17-44dd-9d2c-610e63081206.torrent",
+          "torrent": "torrents/5753f7d3-7ea3-4c95-a497-d25ebf9728c7.torrent",
           "episodes": []
         },
         {
@@ -256,7 +256,7 @@
           ],
           "year": 2024,
           "season_number": 2,
-          "torrent": "torrents/d0eb5c54-69f9-439c-a7ca-1f7b39be9d21.torrent",
+          "torrent": "torrents/30cb02bd-45ab-4764-be60-b6ae771d28be.torrent",
           "episodes": []
         },
         {
@@ -282,7 +282,7 @@
           ],
           "year": 2026,
           "season_number": 3,
-          "torrent": "torrents/d0463998-c181-41f1-8e07-98b94f27ae9a.torrent",
+          "torrent": "torrents/0ead38d7-7cee-4aa6-bbe1-e4c888ea72b7.torrent",
           "episodes": []
         }
       ]
@@ -342,7 +342,7 @@
           ],
           "year": 2022,
           "season_number": 1,
-          "torrent": "torrents/4b195503-a582-4198-9ee4-43b8e74d7518.torrent",
+          "torrent": "torrents/99b807fe-e2d3-40cb-b7da-307a34e652d3.torrent",
           "episodes": []
         },
         {
@@ -369,7 +369,7 @@
           ],
           "year": 2024,
           "season_number": 2,
-          "torrent": "torrents/12f32923-1eff-40a0-a1b5-98c1e3791e53.torrent",
+          "torrent": "torrents/1653511e-3f92-4c89-becf-4841df362cb3.torrent",
           "episodes": []
         },
         {
@@ -396,7 +396,7 @@
           ],
           "year": 2026,
           "season_number": 3,
-          "torrent": "torrents/93259aec-2913-4305-ac95-e1871478747f.torrent",
+          "torrent": "torrents/93e77099-eac5-4a88-8641-63f93c837d70.torrent",
           "episodes": []
         }
       ]
@@ -452,7 +452,7 @@
           ],
           "year": 2021,
           "season_number": 1,
-          "torrent": "torrents/e3373158-703c-4e04-9e48-65d111236dd9.torrent",
+          "torrent": "torrents/7145a06d-bfa0-49ff-a203-867cee648125.torrent",
           "episodes": []
         },
         {
@@ -477,7 +477,7 @@
           ],
           "year": 2023,
           "season_number": 2,
-          "torrent": "torrents/ced1d4ef-9f50-49cf-b8ca-74e494b6bc59.torrent",
+          "torrent": "torrents/7845ec64-2618-453f-8441-d4c156525f34.torrent",
           "episodes": []
         },
         {
@@ -502,7 +502,7 @@
           ],
           "year": 2025,
           "season_number": 3,
-          "torrent": "torrents/fef54d38-f74a-4e17-ba7a-f595c37176a9.torrent",
+          "torrent": "torrents/cabf430c-91c3-445b-9ca5-79d20d88513d.torrent",
           "episodes": []
         }
       ]
@@ -535,7 +535,7 @@
         "tmdb": null
       },
       "poster": "assets/10c148bc-0942-4f24-ac0c-a0411cfa8ba4_poster.jpg",
-      "torrent": "torrents/3a01bd88-e40f-4eb0-9960-35d6604a2f71.torrent",
+      "torrent": "torrents/97a22b7b-2bdb-47fd-a978-f71eb2b5bf1e.torrent",
       "seasons": [
         {
           "type": "season",
@@ -560,7 +560,7 @@
           ],
           "year": 2026,
           "season_number": 1,
-          "torrent": "torrents/3a01bd88-e40f-4eb0-9960-35d6604a2f71.torrent",
+          "torrent": "torrents/97a22b7b-2bdb-47fd-a978-f71eb2b5bf1e.torrent",
           "episodes": []
         }
       ]
@@ -624,7 +624,7 @@
           ],
           "year": 1993,
           "season_number": 1,
-          "torrent": "torrents/486ff41e-96bb-4112-91e1-7f1cb9ab444a.torrent",
+          "torrent": "torrents/daab59ac-6a19-40e4-91a2-c0aaa351e87a.torrent",
           "episodes": []
         },
         {
@@ -653,7 +653,7 @@
           ],
           "year": 1994,
           "season_number": 2,
-          "torrent": "torrents/76e81e59-2fcd-48cc-bb4c-3a3fb4565d61.torrent",
+          "torrent": "torrents/1abc7915-8d79-41a0-b14a-ccca4d1ed959.torrent",
           "episodes": []
         },
         {
@@ -682,7 +682,7 @@
           ],
           "year": 1995,
           "season_number": 3,
-          "torrent": "torrents/68e0bec5-fe1f-4590-956e-026f60a55fd6.torrent",
+          "torrent": "torrents/90e3a4aa-8cfa-41ef-8fdc-d0a83f8b170b.torrent",
           "episodes": []
         },
         {
@@ -711,7 +711,7 @@
           ],
           "year": 1996,
           "season_number": 4,
-          "torrent": "torrents/5c31b5c2-12df-40ad-9320-b607a2dc38a0.torrent",
+          "torrent": "torrents/25f378d1-6384-46c4-a623-f8961ef9349c.torrent",
           "episodes": []
         },
         {
@@ -740,7 +740,7 @@
           ],
           "year": 1997,
           "season_number": 5,
-          "torrent": "torrents/0f7d3b02-287e-46aa-877f-5b309a47f163.torrent",
+          "torrent": "torrents/ec558201-3082-4c39-80c1-696e0a2186ce.torrent",
           "episodes": []
         },
         {
@@ -769,7 +769,7 @@
           ],
           "year": 1998,
           "season_number": 6,
-          "torrent": "torrents/66c6e626-9271-4bfe-9c46-8aa002719a81.torrent",
+          "torrent": "torrents/33e531f4-9fd6-4805-a60a-f2ef5a158b95.torrent",
           "episodes": []
         },
         {
@@ -798,7 +798,7 @@
           ],
           "year": 1999,
           "season_number": 7,
-          "torrent": "torrents/be9f1076-2588-4997-b6f0-e0a23717df9e.torrent",
+          "torrent": "torrents/5eaf735f-28ea-4104-92fa-95b8fccb26f2.torrent",
           "episodes": []
         },
         {
@@ -827,7 +827,7 @@
           ],
           "year": 2000,
           "season_number": 8,
-          "torrent": "torrents/3d387e7a-99f2-4f2d-835d-f2d60a30bf5c.torrent",
+          "torrent": "torrents/0a4535a5-0a40-4a69-a86d-a0df9d25db50.torrent",
           "episodes": []
         },
         {
@@ -856,7 +856,7 @@
           ],
           "year": 2001,
           "season_number": 9,
-          "torrent": "torrents/947f8939-132c-42a1-b38b-58014ff5891a.torrent",
+          "torrent": "torrents/cbc6a3c5-18af-4c4e-81c5-cba2724fab5b.torrent",
           "episodes": []
         },
         {
@@ -885,7 +885,7 @@
           ],
           "year": 2016,
           "season_number": 10,
-          "torrent": "torrents/93f639e9-0f5c-40bf-91bc-f8a2d011e49b.torrent",
+          "torrent": "torrents/4f6d5a2b-bb67-4747-a918-17a29ba0cf59.torrent",
           "episodes": []
         },
         {
@@ -914,7 +914,7 @@
           ],
           "year": 2018,
           "season_number": 11,
-          "torrent": "torrents/b5fd8680-60e7-47fd-82b0-a05b092e410a.torrent",
+          "torrent": "torrents/900455bb-e5d0-407b-828f-aa6305e615ee.torrent",
           "episodes": []
         }
       ]
@@ -946,7 +946,7 @@
         "tmdb": null
       },
       "poster": "assets/bbe5cebb-4352-411b-8830-d5f961d09137_poster.jpg",
-      "torrent": "torrents/14d47955-6512-4503-9978-6c46ea6d7475.torrent",
+      "torrent": "torrents/83c73c32-b9bc-42fe-9258-c9496fe80165.torrent",
       "seasons": [
         {
           "type": "season",
@@ -970,7 +970,7 @@
           ],
           "year": 2025,
           "season_number": 1,
-          "torrent": "torrents/14d47955-6512-4503-9978-6c46ea6d7475.torrent",
+          "torrent": "torrents/83c73c32-b9bc-42fe-9258-c9496fe80165.torrent",
           "episodes": []
         }
       ]
@@ -1028,7 +1028,7 @@
           ],
           "year": 2021,
           "season_number": 1,
-          "torrent": "torrents/30de537f-db7e-479f-93ae-2d8b3df86472.torrent",
+          "torrent": "torrents/e833caab-732e-4035-92ef-7bcdde1c610d.torrent",
           "episodes": []
         },
         {
@@ -1054,7 +1054,7 @@
           ],
           "year": 2026,
           "season_number": 2,
-          "torrent": "torrents/b3d5ef79-b037-4ed6-bcc0-bd8a1df85432.torrent",
+          "torrent": "torrents/f2263e3d-37c8-4e11-bcb2-63b33a99cf47.torrent",
           "episodes": []
         }
       ]
@@ -1087,7 +1087,7 @@
         "tmdb": null
       },
       "poster": "assets/24b33eaf-781c-472c-aa74-dd4f9accfe38_poster.jpg",
-      "torrent": "torrents/5312af22-ad19-4ec1-9732-ee58d744b6c4.torrent",
+      "torrent": "torrents/448116bc-0b0f-4ed8-a99e-0d5e8272379e.torrent",
       "seasons": [
         {
           "type": "season",
@@ -1112,7 +1112,7 @@
           ],
           "year": 2020,
           "season_number": 1,
-          "torrent": "torrents/5312af22-ad19-4ec1-9732-ee58d744b6c4.torrent",
+          "torrent": "torrents/448116bc-0b0f-4ed8-a99e-0d5e8272379e.torrent",
           "episodes": []
         }
       ]
@@ -1145,7 +1145,7 @@
         "tmdb": null
       },
       "poster": "assets/165182ed-48d4-416b-a740-cebd2fd33800_poster.jpg",
-      "torrent": "torrents/343f736d-5ddf-445d-bc10-bcaa3ed08348.torrent",
+      "torrent": "torrents/3d79ecce-96ea-4825-9c82-bb7477da1d45.torrent",
       "seasons": [
         {
           "type": "season",
@@ -1170,7 +1170,7 @@
           ],
           "year": 2024,
           "season_number": 1,
-          "torrent": "torrents/343f736d-5ddf-445d-bc10-bcaa3ed08348.torrent",
+          "torrent": "torrents/3d79ecce-96ea-4825-9c82-bb7477da1d45.torrent",
           "episodes": []
         }
       ]
@@ -1234,7 +1234,7 @@
           ],
           "year": 2005,
           "season_number": 1,
-          "torrent": "torrents/0ecdb9a7-0b9b-4199-9050-f8c8a3c96082.torrent",
+          "torrent": "torrents/6b790f39-3f0a-4d7f-b515-50fb6383f53f.torrent",
           "episodes": []
         },
         {
@@ -1263,7 +1263,7 @@
           ],
           "year": 2006,
           "season_number": 2,
-          "torrent": "torrents/000314be-0bb1-4e85-b32e-f1f61718e40b.torrent",
+          "torrent": "torrents/a27badb8-c1a7-4e28-92a7-9d19c500bd5a.torrent",
           "episodes": []
         },
         {
@@ -1292,7 +1292,7 @@
           ],
           "year": 2007,
           "season_number": 3,
-          "torrent": "torrents/26582c77-3a91-485f-b71a-338f790dd0f6.torrent",
+          "torrent": "torrents/0b8ce25c-fd31-49a7-b8ef-66ac2fb70abf.torrent",
           "episodes": []
         },
         {
@@ -1321,7 +1321,7 @@
           ],
           "year": 2008,
           "season_number": 4,
-          "torrent": "torrents/7cf7be94-cb53-4795-9afd-ba96d81dbbb8.torrent",
+          "torrent": "torrents/12be774a-b988-4aea-ba34-7977f53e09bc.torrent",
           "episodes": []
         },
         {
@@ -1350,7 +1350,7 @@
           ],
           "year": 2017,
           "season_number": 5,
-          "torrent": "torrents/1f536cdc-6d56-4457-9687-360e6aae9160.torrent",
+          "torrent": "torrents/66f2f4a1-9ce6-4f28-a038-333b3fa06764.torrent",
           "episodes": []
         }
       ]
@@ -1408,7 +1408,7 @@
           ],
           "year": 2022,
           "season_number": 1,
-          "torrent": "torrents/20dfea77-f65d-4225-a22e-12bc75d0a06e.torrent",
+          "torrent": "torrents/8608244c-05a1-4da7-88c5-1c7f85215794.torrent",
           "episodes": []
         },
         {
@@ -1434,7 +1434,7 @@
           ],
           "year": 2024,
           "season_number": 2,
-          "torrent": "torrents/29c76a2a-1b2d-4140-a1f2-a1ea99e117dd.torrent",
+          "torrent": "torrents/cf23eb24-93bc-4022-9fcf-75cbf768cffe.torrent",
           "episodes": []
         }
       ]
@@ -1496,7 +1496,7 @@
           ],
           "year": 2022,
           "season_number": 1,
-          "torrent": "torrents/1062db1c-8c66-4cd4-8a47-d6afa89285f2.torrent",
+          "torrent": "torrents/3e37831e-3461-4aa2-8fda-c8c0d0ac64ea.torrent",
           "episodes": []
         },
         {
@@ -1524,7 +1524,7 @@
           ],
           "year": 2023,
           "season_number": 2,
-          "torrent": "torrents/31c23441-24d0-4e50-a3db-b2a554b68037.torrent",
+          "torrent": "torrents/a2587c9c-90d4-426d-9d79-412f088e6874.torrent",
           "episodes": []
         },
         {
@@ -1552,7 +1552,7 @@
           ],
           "year": 2024,
           "season_number": 3,
-          "torrent": "torrents/de6ff2a4-1864-466c-8e9c-2d00e4bf422c.torrent",
+          "torrent": "torrents/e714cd83-e694-4d7c-8497-319fb9edc856.torrent",
           "episodes": []
         },
         {
@@ -1580,7 +1580,7 @@
           ],
           "year": 2026,
           "season_number": 4,
-          "torrent": "torrents/8a917e7a-4a86-45ee-8fec-a9c13129e728.torrent",
+          "torrent": "torrents/fc510b35-8d23-4e2a-bdd1-f53aa5d13743.torrent",
           "episodes": []
         }
       ]
@@ -1636,7 +1636,7 @@
           ],
           "year": 2021,
           "season_number": 1,
-          "torrent": "torrents/691cff63-da3a-4b21-92d6-3b22b2660393.torrent",
+          "torrent": "torrents/a3182e46-c328-429d-87ba-207e2728ef9f.torrent",
           "episodes": []
         },
         {
@@ -1661,7 +1661,7 @@
           ],
           "year": 2023,
           "season_number": 2,
-          "torrent": "torrents/0d0db8ed-298a-453b-9c9d-7d17704fd524.torrent",
+          "torrent": "torrents/0732bc51-5ef8-4b15-8dd5-fdce141e9559.torrent",
           "episodes": []
         },
         {
@@ -1686,7 +1686,7 @@
           ],
           "year": 2025,
           "season_number": 3,
-          "torrent": "torrents/065cdd08-8d6b-4221-83a8-1ed045cccd93.torrent",
+          "torrent": "torrents/9d16a4ac-25a2-4d12-b346-a08ad17f4d05.torrent",
           "episodes": []
         }
       ]
@@ -1742,7 +1742,7 @@
           ],
           "year": 2014,
           "season_number": 1,
-          "torrent": "torrents/4bf77eea-22b7-4926-9769-4548489413e9.torrent",
+          "torrent": "torrents/141d1186-410a-40d5-aec9-ee8cb9aa27ba.torrent",
           "episodes": []
         },
         {
@@ -1767,7 +1767,7 @@
           ],
           "year": 2015,
           "season_number": 2,
-          "torrent": "torrents/4f6bb103-e3c4-4e96-8a39-af5439270faa.torrent",
+          "torrent": "torrents/38bcd844-c99e-4383-b11b-46795b1ec4a3.torrent",
           "episodes": []
         },
         {
@@ -1792,7 +1792,7 @@
           ],
           "year": 2017,
           "season_number": 3,
-          "torrent": "torrents/6385bcba-15cd-4196-8c47-e549c860a0c3.torrent",
+          "torrent": "torrents/3efbf2e7-e830-4f77-b82e-21955d662bf8.torrent",
           "episodes": []
         }
       ]
@@ -1824,7 +1824,7 @@
         "tmdb": null
       },
       "poster": "assets/0d0cb646-16ae-404b-8297-dbbdd821ef03_poster.jpg",
-      "torrent": "torrents/a34af9da-c88b-4ae3-ab01-dbd05ff4e193.torrent",
+      "torrent": "torrents/e374e3af-2d54-4a87-800e-aa42bf83403b.torrent",
       "seasons": [
         {
           "type": "season",
@@ -1848,7 +1848,7 @@
           ],
           "year": 2026,
           "season_number": 1,
-          "torrent": "torrents/a34af9da-c88b-4ae3-ab01-dbd05ff4e193.torrent",
+          "torrent": "torrents/e374e3af-2d54-4a87-800e-aa42bf83403b.torrent",
           "episodes": []
         }
       ]
@@ -1879,7 +1879,7 @@
         "tmdb": null
       },
       "poster": "assets/dafbb122-ef27-4f38-8309-7939443fc7b1_poster.jpg",
-      "torrent": "torrents/cdea62c4-36e9-4d1c-9887-2cde8058c737.torrent",
+      "torrent": "torrents/12915948-e86e-4910-b449-ba8fa701c18d.torrent",
       "seasons": [
         {
           "type": "season",
@@ -1902,7 +1902,7 @@
           ],
           "year": 2019,
           "season_number": 1,
-          "torrent": "torrents/cdea62c4-36e9-4d1c-9887-2cde8058c737.torrent",
+          "torrent": "torrents/12915948-e86e-4910-b449-ba8fa701c18d.torrent",
           "episodes": []
         }
       ]
@@ -1939,7 +1939,7 @@
         "tmdb": null
       },
       "poster": "assets/ee5d5bc2-c6ae-4fa4-9c1e-1b31c871fc02_poster.jpg",
-      "torrent": "torrents/a028383e-c2b7-4ebf-8706-ed1baaa2781d.torrent",
+      "torrent": "torrents/89d3a1c7-bd18-4880-b524-aef49008f8cd.torrent",
       "seasons": [
         {
           "type": "season",
@@ -1968,7 +1968,7 @@
           ],
           "year": 2013,
           "season_number": 1,
-          "torrent": "torrents/a028383e-c2b7-4ebf-8706-ed1baaa2781d.torrent",
+          "torrent": "torrents/89d3a1c7-bd18-4880-b524-aef49008f8cd.torrent",
           "episodes": []
         },
         {
@@ -1998,7 +1998,7 @@
           ],
           "year": 2014,
           "season_number": 2,
-          "torrent": "torrents/a028383e-c2b7-4ebf-8706-ed1baaa2781d.torrent",
+          "torrent": "torrents/89d3a1c7-bd18-4880-b524-aef49008f8cd.torrent",
           "episodes": []
         },
         {
@@ -2028,7 +2028,7 @@
           ],
           "year": 2015,
           "season_number": 3,
-          "torrent": "torrents/a028383e-c2b7-4ebf-8706-ed1baaa2781d.torrent",
+          "torrent": "torrents/89d3a1c7-bd18-4880-b524-aef49008f8cd.torrent",
           "episodes": []
         }
       ]
@@ -2066,7 +2066,7 @@
         "tmdb": null
       },
       "poster": "assets/850e3fc7-871f-47d6-94be-a8b3ce0ffd98_poster.jpg",
-      "torrent": "torrents/c9a2e381-2bb7-4121-9478-4d28d3eebbe5.torrent",
+      "torrent": "torrents/3daa7f62-013c-40a8-9a81-9587d693f075.torrent",
       "seasons": [
         {
           "type": "season",
@@ -2096,7 +2096,7 @@
           ],
           "year": 1999,
           "season_number": 1,
-          "torrent": "torrents/c9a2e381-2bb7-4121-9478-4d28d3eebbe5.torrent",
+          "torrent": "torrents/3daa7f62-013c-40a8-9a81-9587d693f075.torrent",
           "episodes": []
         }
       ]
@@ -2154,7 +2154,7 @@
           ],
           "year": 2023,
           "season_number": 1,
-          "torrent": "torrents/ef4cf282-551f-4bdf-b4b4-7df0aa88bba6.torrent",
+          "torrent": "torrents/609e25cf-d50d-4f85-86b9-286cc5b38a06.torrent",
           "episodes": []
         },
         {
@@ -2180,7 +2180,7 @@
           ],
           "year": 2025,
           "season_number": 2,
-          "torrent": "torrents/9162056a-5ab6-419b-ad4a-f692f6941760.torrent",
+          "torrent": "torrents/f7583d58-066c-4f30-bfde-3711981e44ea.torrent",
           "episodes": []
         }
       ]
@@ -2212,7 +2212,7 @@
         "tmdb": null
       },
       "poster": "assets/0db96e65-4f10-4a61-aff0-bf41387af581_poster.jpg",
-      "torrent": "torrents/86b75345-7bbd-405b-9686-8d84cfbc3864.torrent",
+      "torrent": "torrents/2c86ca33-157b-4b37-9f7f-79503bd9f975.torrent",
       "seasons": [
         {
           "type": "season",
@@ -2236,7 +2236,7 @@
           ],
           "year": 2024,
           "season_number": 1,
-          "torrent": "torrents/86b75345-7bbd-405b-9686-8d84cfbc3864.torrent",
+          "torrent": "torrents/2c86ca33-157b-4b37-9f7f-79503bd9f975.torrent",
           "episodes": []
         }
       ]
@@ -2268,7 +2268,7 @@
         "tmdb": null
       },
       "poster": "assets/f8293ea7-cd0e-4b42-b74b-338b36cfbd91_poster.jpg",
-      "torrent": "torrents/6b95c573-1d95-43b4-a228-f33ce0e2f142.torrent",
+      "torrent": "torrents/dd02fbb0-e825-427b-8621-5d94f47f9db0.torrent",
       "seasons": [
         {
           "type": "season",
@@ -2292,7 +2292,7 @@
           ],
           "year": 2022,
           "season_number": 1,
-          "torrent": "torrents/6b95c573-1d95-43b4-a228-f33ce0e2f142.torrent",
+          "torrent": "torrents/dd02fbb0-e825-427b-8621-5d94f47f9db0.torrent",
           "episodes": []
         }
       ]
@@ -2326,7 +2326,7 @@
         "tmdb": null
       },
       "poster": "assets/c715e42f-8ba9-48ad-a908-53cb29913b59_poster.jpg",
-      "torrent": "torrents/117e34e0-c10d-4b64-bd87-b1e7f6b3c6ad.torrent",
+      "torrent": "torrents/31ba200f-f217-4140-95c1-228a6ac61aaf.torrent",
       "seasons": [
         {
           "type": "season",
@@ -2352,7 +2352,7 @@
           ],
           "year": 2005,
           "season_number": 1,
-          "torrent": "torrents/117e34e0-c10d-4b64-bd87-b1e7f6b3c6ad.torrent",
+          "torrent": "torrents/31ba200f-f217-4140-95c1-228a6ac61aaf.torrent",
           "episodes": []
         }
       ]
@@ -2386,7 +2386,7 @@
         "tmdb": null
       },
       "poster": "assets/9a813667-e6bf-4d85-9394-9cec1df6ff22_poster.jpg",
-      "torrent": "torrents/19190e8e-883c-439e-9b82-7f95b1e0739e.torrent",
+      "torrent": "torrents/ec2198ca-676c-4ec3-b797-adebf1a8ac1f.torrent",
       "seasons": [
         {
           "type": "season",
@@ -2412,7 +2412,7 @@
           ],
           "year": 2021,
           "season_number": 1,
-          "torrent": "torrents/19190e8e-883c-439e-9b82-7f95b1e0739e.torrent",
+          "torrent": "torrents/ec2198ca-676c-4ec3-b797-adebf1a8ac1f.torrent",
           "episodes": []
         }
       ]
@@ -2470,7 +2470,7 @@
           ],
           "year": 2015,
           "season_number": 1,
-          "torrent": "torrents/9ac63467-e575-4551-9dae-9bdfff4e171a.torrent",
+          "torrent": "torrents/55dfecab-bed5-4ca9-b232-324576365f97.torrent",
           "episodes": []
         },
         {
@@ -2496,7 +2496,7 @@
           ],
           "year": 2023,
           "season_number": 2,
-          "torrent": "torrents/21534cf4-1350-4c59-b65b-613669701061.torrent",
+          "torrent": "torrents/3a639ddb-1b1b-45e2-b555-2d96840e6bde.torrent",
           "episodes": []
         }
       ]
@@ -2563,7 +2563,7 @@
           ],
           "year": 2017,
           "season_number": 1,
-          "torrent": "torrents/db24e2bb-355d-47c4-9488-7c890405148c.torrent",
+          "torrent": "torrents/3f3ca9cd-5045-4510-90aa-f0eec47b82da.torrent",
           "episodes": []
         },
         {
@@ -2592,7 +2592,7 @@
           ],
           "year": 2019,
           "season_number": 2,
-          "torrent": "torrents/27bc8134-63d6-4eed-b5bb-c8e91e37f52b.torrent",
+          "torrent": "torrents/361d5407-a8aa-4f07-9624-c907218f3244.torrent",
           "episodes": []
         }
       ]
@@ -2628,7 +2628,7 @@
         "kinopoisk": 6.9
       },
       "poster": "assets/93446a19-1134-48d3-b3f4-c81b182d5869_poster.jpg",
-      "torrent": "torrents/088ba8d5-9ee3-44be-8b41-8caa7728f94c.torrent",
+      "torrent": "torrents/d57f5230-9290-4fdd-8ade-75cec36495be.torrent",
       "seasons": [
         {
           "type": "season",
@@ -2653,7 +2653,7 @@
           ],
           "year": 2023,
           "season_number": 1,
-          "torrent": "torrents/088ba8d5-9ee3-44be-8b41-8caa7728f94c.torrent",
+          "torrent": "torrents/d57f5230-9290-4fdd-8ade-75cec36495be.torrent",
           "episodes": []
         },
         {
@@ -2679,7 +2679,7 @@
           ],
           "year": 2025,
           "season_number": 2,
-          "torrent": "torrents/088ba8d5-9ee3-44be-8b41-8caa7728f94c.torrent",
+          "torrent": "torrents/d57f5230-9290-4fdd-8ade-75cec36495be.torrent",
           "episodes": []
         }
       ]
@@ -2717,7 +2717,7 @@
         "kinopoisk": 6.7
       },
       "poster": "assets/037227cd-c7fd-49f6-bdb7-2710e6b2df7a_poster.jpg",
-      "torrent": "torrents/092838eb-8c48-4d6f-9dbb-4ac264a05d6f.torrent",
+      "torrent": "torrents/f63f36db-385a-477a-99d4-6be234948e5a.torrent",
       "seasons": [
         {
           "type": "season",
@@ -2744,7 +2744,7 @@
           ],
           "year": 2024,
           "season_number": 1,
-          "torrent": "torrents/092838eb-8c48-4d6f-9dbb-4ac264a05d6f.torrent",
+          "torrent": "torrents/f63f36db-385a-477a-99d4-6be234948e5a.torrent",
           "episodes": []
         }
       ]
@@ -2780,7 +2780,7 @@
         "kinopoisk": 6.3
       },
       "poster": "assets/6d89dd1f-cd74-4743-9d44-249fa8b7373d_poster.jpg",
-      "torrent": "torrents/fac5596e-a287-4be7-b894-e2448f7d1647.torrent",
+      "torrent": "torrents/5312e989-9f9d-42a6-bc97-fea29fb2cdf3.torrent",
       "seasons": [
         {
           "type": "season",
@@ -2805,7 +2805,7 @@
           ],
           "year": 2023,
           "season_number": 1,
-          "torrent": "torrents/fac5596e-a287-4be7-b894-e2448f7d1647.torrent",
+          "torrent": "torrents/5312e989-9f9d-42a6-bc97-fea29fb2cdf3.torrent",
           "episodes": []
         }
       ]
@@ -2845,7 +2845,7 @@
         "kinopoisk": 7.4
       },
       "poster": "assets/80b9d1d8-4bcf-41e3-8f6d-dfabc0077d94_poster.jpg",
-      "torrent": "torrents/3938f779-5e22-4417-90d0-75e2c7c87b0d.torrent",
+      "torrent": "torrents/01ec327f-c09e-4532-a4b3-41d1e222378c.torrent",
       "seasons": [
         {
           "type": "season",
@@ -2874,7 +2874,7 @@
           ],
           "year": 2023,
           "season_number": 1,
-          "torrent": "torrents/3938f779-5e22-4417-90d0-75e2c7c87b0d.torrent",
+          "torrent": "torrents/01ec327f-c09e-4532-a4b3-41d1e222378c.torrent",
           "episodes": []
         }
       ]
@@ -2912,7 +2912,7 @@
         "kinopoisk": 6.1
       },
       "poster": "assets/7d0ab4a6-b65c-47bb-ba0f-d83483f29a0f_poster.jpg",
-      "torrent": "torrents/fdd597f6-b98e-45ea-8428-9191b77fb59a.torrent",
+      "torrent": "torrents/cc1d9f57-5e01-4fa5-b75c-1766dba55a89.torrent",
       "seasons": [
         {
           "type": "season",
@@ -2939,7 +2939,7 @@
           ],
           "year": 2022,
           "season_number": 1,
-          "torrent": "torrents/fdd597f6-b98e-45ea-8428-9191b77fb59a.torrent",
+          "torrent": "torrents/cc1d9f57-5e01-4fa5-b75c-1766dba55a89.torrent",
           "episodes": []
         }
       ]
@@ -2975,7 +2975,7 @@
         "kinopoisk": 6.5
       },
       "poster": "assets/2ff052d5-379d-4716-8b24-708b2c069fb8_poster.jpg",
-      "torrent": "torrents/ef94286e-230a-4967-8d98-7b4bede1b35c.torrent",
+      "torrent": "torrents/e13fa426-4791-4521-a714-f80440db7288.torrent",
       "seasons": [
         {
           "type": "season",
@@ -3000,7 +3000,7 @@
           ],
           "year": 2023,
           "season_number": 1,
-          "torrent": "torrents/ef94286e-230a-4967-8d98-7b4bede1b35c.torrent",
+          "torrent": "torrents/e13fa426-4791-4521-a714-f80440db7288.torrent",
           "episodes": []
         }
       ]
@@ -3065,7 +3065,7 @@
           ],
           "year": 2019,
           "season_number": 1,
-          "torrent": "torrents/08ab02dc-32c0-42e5-83a3-09f83ec26f8a.torrent",
+          "torrent": "torrents/57f65ff9-1f27-494f-abde-7a558c2afe93.torrent",
           "episodes": []
         },
         {
@@ -3093,7 +3093,7 @@
           ],
           "year": 2020,
           "season_number": 2,
-          "torrent": "torrents/6fa0cc8e-e664-48b5-9a43-a8a26c2fbda4.torrent",
+          "torrent": "torrents/9f8d334f-efb0-47f8-ab71-0d013975b33a.torrent",
           "episodes": []
         },
         {
@@ -3121,7 +3121,7 @@
           ],
           "year": 2022,
           "season_number": 3,
-          "torrent": "torrents/3b59cd2a-cc34-4db0-a5f7-e891a8242b1d.torrent",
+          "torrent": "torrents/4870290e-525e-44ea-a92d-313cd818e1f1.torrent",
           "episodes": []
         },
         {
@@ -3149,7 +3149,7 @@
           ],
           "year": 2024,
           "season_number": 4,
-          "torrent": "torrents/268c0aff-1d85-44ca-8377-fb7d63c85c04.torrent",
+          "torrent": "torrents/928c686a-b1b6-4124-844f-1cb28f01d368.torrent",
           "episodes": []
         },
         {
@@ -3177,7 +3177,7 @@
           ],
           "year": 2026,
           "season_number": 5,
-          "torrent": "torrents/716f0a3a-1ee5-4c57-88f0-2a3e0a9ac05a.torrent",
+          "torrent": "torrents/1105bfba-0016-4d17-a650-97107f89e9e0.torrent",
           "episodes": []
         }
       ]
@@ -3214,7 +3214,7 @@
         "kinopoisk": 7.5
       },
       "poster": "assets/f1b5cf5a-af96-4cee-9edf-c02f87024c35_poster.jpg",
-      "torrent": "torrents/3e30b4a6-c1e2-47db-86fb-b3440449a72e.torrent",
+      "torrent": "torrents/bf29b322-c5d0-4181-8e5b-8e0c3fba72b2.torrent",
       "seasons": [
         {
           "type": "season",
@@ -3240,7 +3240,7 @@
           ],
           "year": 2026,
           "season_number": 1,
-          "torrent": "torrents/3e30b4a6-c1e2-47db-86fb-b3440449a72e.torrent",
+          "torrent": "torrents/bf29b322-c5d0-4181-8e5b-8e0c3fba72b2.torrent",
           "episodes": []
         }
       ]
@@ -3277,7 +3277,7 @@
         "kinopoisk": 7.4
       },
       "poster": "assets/49ffe7ec-d56e-4e2e-9e97-00851b6d30c4_poster.jpg",
-      "torrent": "torrents/2c2628d0-355d-4f96-97b4-5920359a1ed1.torrent",
+      "torrent": "torrents/3111e4bd-6cb9-4d17-a57b-ed62becf60f3.torrent",
       "seasons": [
         {
           "type": "season",
@@ -3303,7 +3303,7 @@
           ],
           "year": 2026,
           "season_number": 1,
-          "torrent": "torrents/2c2628d0-355d-4f96-97b4-5920359a1ed1.torrent",
+          "torrent": "torrents/3111e4bd-6cb9-4d17-a57b-ed62becf60f3.torrent",
           "episodes": []
         }
       ]
@@ -3341,7 +3341,7 @@
         "kinopoisk": 7.4
       },
       "poster": "assets/30037fcb-6e74-45c9-a212-049e66148991_poster.jpg",
-      "torrent": "torrents/836b953a-1fbc-41fe-92e9-eefe1657e2f6.torrent",
+      "torrent": "torrents/7010112c-0b59-4c57-b2e5-1a6c6004ac61.torrent",
       "seasons": [
         {
           "type": "season",
@@ -3368,7 +3368,7 @@
           ],
           "year": 2026,
           "season_number": 1,
-          "torrent": "torrents/836b953a-1fbc-41fe-92e9-eefe1657e2f6.torrent",
+          "torrent": "torrents/7010112c-0b59-4c57-b2e5-1a6c6004ac61.torrent",
           "episodes": []
         }
       ]
@@ -3404,7 +3404,7 @@
         "kinopoisk": 7.4
       },
       "poster": "assets/107f1c87-60e7-47a6-999b-a3fc58fddcaa_poster.jpg",
-      "torrent": "torrents/79ef19f8-4ad2-4726-bedd-79a61cc78979.torrent",
+      "torrent": "torrents/48676bc3-c377-4ef1-9054-9d8ba3d40307.torrent",
       "seasons": [
         {
           "type": "season",
@@ -3429,7 +3429,7 @@
           ],
           "year": 2026,
           "season_number": 1,
-          "torrent": "torrents/79ef19f8-4ad2-4726-bedd-79a61cc78979.torrent",
+          "torrent": "torrents/48676bc3-c377-4ef1-9054-9d8ba3d40307.torrent",
           "episodes": []
         }
       ]
@@ -3465,7 +3465,7 @@
         "kinopoisk": 7.2
       },
       "poster": "assets/858281fa-061a-4c41-b637-7513837961a2_poster.jpg",
-      "torrent": "torrents/e8a81f1c-5f2c-44bd-9aff-88c534c2a0dc.torrent",
+      "torrent": "torrents/5b18dd1c-96ea-400a-8a6e-cb048d69e454.torrent",
       "seasons": [
         {
           "type": "season",
@@ -3490,7 +3490,7 @@
           ],
           "year": 2026,
           "season_number": 1,
-          "torrent": "torrents/e8a81f1c-5f2c-44bd-9aff-88c534c2a0dc.torrent",
+          "torrent": "torrents/5b18dd1c-96ea-400a-8a6e-cb048d69e454.torrent",
           "episodes": []
         }
       ]
@@ -3527,7 +3527,7 @@
         "kinopoisk": 7.0
       },
       "poster": "assets/0cea5011-1bb4-4244-af03-8a838496d3e1_poster.jpg",
-      "torrent": "torrents/975d932d-72ef-492b-b916-803a918b01e7.torrent",
+      "torrent": "torrents/9c959ebd-7f69-4fb4-b065-8a7898fd903d.torrent",
       "seasons": [
         {
           "type": "season",
@@ -3553,7 +3553,7 @@
           ],
           "year": 2026,
           "season_number": 1,
-          "torrent": "torrents/975d932d-72ef-492b-b916-803a918b01e7.torrent",
+          "torrent": "torrents/9c959ebd-7f69-4fb4-b065-8a7898fd903d.torrent",
           "episodes": []
         }
       ]
@@ -3589,7 +3589,7 @@
         "kinopoisk": 7.6
       },
       "poster": "assets/292689d4-86d8-43ab-9a24-1df3da40e3c0_poster.jpg",
-      "torrent": "torrents/b758092c-f8df-484d-a849-04bbad7210ab.torrent",
+      "torrent": "torrents/6fa4ebcc-8028-45bb-9267-2e232366dd60.torrent",
       "seasons": [
         {
           "type": "season",
@@ -3614,7 +3614,7 @@
           ],
           "year": 2019,
           "season_number": 1,
-          "torrent": "torrents/b758092c-f8df-484d-a849-04bbad7210ab.torrent",
+          "torrent": "torrents/6fa4ebcc-8028-45bb-9267-2e232366dd60.torrent",
           "episodes": []
         }
       ]
@@ -3650,7 +3650,7 @@
         "kinopoisk": 7.6
       },
       "poster": "assets/38da4acc-eff8-4347-8874-a13b923ca7f4_poster.jpg",
-      "torrent": "torrents/cfd32ad3-2ae0-47fe-b0c5-3b73dab06585.torrent",
+      "torrent": "torrents/22d34a0a-4b2d-4846-b112-5cafd6680419.torrent",
       "seasons": [
         {
           "type": "season",
@@ -3675,7 +3675,7 @@
           ],
           "year": 2020,
           "season_number": 1,
-          "torrent": "torrents/cfd32ad3-2ae0-47fe-b0c5-3b73dab06585.torrent",
+          "torrent": "torrents/22d34a0a-4b2d-4846-b112-5cafd6680419.torrent",
           "episodes": []
         }
       ]
@@ -3716,7 +3716,7 @@
         "kinopoisk": 8.2
       },
       "poster": "assets/c69e4f39-8f28-4247-881f-8a324c8951b6_poster.jpg",
-      "torrent": "torrents/dc1fc17a-bd1b-4388-bad5-8a65f95c7814.torrent",
+      "torrent": "torrents/4e530ec3-4b1b-47ee-bc72-3dd881ddff04.torrent",
       "seasons": [
         {
           "type": "season",
@@ -3746,7 +3746,7 @@
           ],
           "year": 2019,
           "season_number": 1,
-          "torrent": "torrents/dc1fc17a-bd1b-4388-bad5-8a65f95c7814.torrent",
+          "torrent": "torrents/4e530ec3-4b1b-47ee-bc72-3dd881ddff04.torrent",
           "episodes": []
         },
         {
@@ -3777,7 +3777,7 @@
           ],
           "year": 2021,
           "season_number": 2,
-          "torrent": "torrents/a8104893-7516-4fc7-94f7-5887415b0df8.torrent",
+          "torrent": "torrents/fbd49077-22a4-4253-8458-7e5c3d9551e1.torrent",
           "episodes": []
         },
         {
@@ -3808,7 +3808,7 @@
           ],
           "year": 2022,
           "season_number": 3,
-          "torrent": "torrents/ee091298-932c-47ec-af73-8ffb2f246137.torrent",
+          "torrent": "torrents/e1cf53bc-77f3-4450-9a0b-f4a99b396a1b.torrent",
           "episodes": []
         },
         {
@@ -3839,7 +3839,7 @@
           ],
           "year": 2025,
           "season_number": 4,
-          "torrent": "torrents/cf91a6cc-4d60-4f84-8842-9cef923fd840.torrent",
+          "torrent": "torrents/67fc1730-79c9-4a24-b750-e872164cbdbf.torrent",
           "episodes": []
         }
       ]
@@ -3874,7 +3874,7 @@
         "kinopoisk": 7.5
       },
       "poster": "assets/54e89ff2-93ec-465a-86c4-a8fc656e837d_poster.png",
-      "torrent": "torrents/f9e04249-c15f-432d-a8f5-fc35e94b31c2.torrent",
+      "torrent": "torrents/8911698d-4131-47d6-a9da-0226888be7c2.torrent",
       "seasons": [
         {
           "type": "season",
@@ -3898,7 +3898,7 @@
           ],
           "year": 2025,
           "season_number": 1,
-          "torrent": "torrents/f9e04249-c15f-432d-a8f5-fc35e94b31c2.torrent",
+          "torrent": "torrents/8911698d-4131-47d6-a9da-0226888be7c2.torrent",
           "episodes": []
         }
       ]
@@ -3934,7 +3934,7 @@
         "kinopoisk": 6.8
       },
       "poster": "assets/6dbbc1a0-6370-48ea-bf04-7a86f7c1a46f_poster.jpg",
-      "torrent": "torrents/65aa0db2-2af2-40d6-9c9b-ae268cf703dc.torrent",
+      "torrent": "torrents/82f6a075-7799-42f6-8d8f-68d19de50101.torrent",
       "seasons": [
         {
           "type": "season",
@@ -3959,7 +3959,7 @@
           ],
           "year": 2025,
           "season_number": 1,
-          "torrent": "torrents/65aa0db2-2af2-40d6-9c9b-ae268cf703dc.torrent",
+          "torrent": "torrents/82f6a075-7799-42f6-8d8f-68d19de50101.torrent",
           "episodes": []
         }
       ]
@@ -3996,7 +3996,7 @@
         "kinopoisk": 7.7
       },
       "poster": "assets/9f13ac78-2920-41e3-9db4-9bdf395b356a_poster.jpg",
-      "torrent": "torrents/d1278951-4a47-4492-bba6-2695a24518da.torrent",
+      "torrent": "torrents/f9c6d654-cc67-42dc-a1b3-2efc9f7b7fae.torrent",
       "seasons": [
         {
           "type": "season",
@@ -4022,7 +4022,7 @@
           ],
           "year": 2025,
           "season_number": 1,
-          "torrent": "torrents/d1278951-4a47-4492-bba6-2695a24518da.torrent",
+          "torrent": "torrents/f9c6d654-cc67-42dc-a1b3-2efc9f7b7fae.torrent",
           "episodes": []
         }
       ]
@@ -4083,7 +4083,7 @@
           ],
           "year": 2012,
           "season_number": 1,
-          "torrent": "torrents/f8573056-10b9-4fca-8778-e270f50b4e44.torrent",
+          "torrent": "torrents/876dbc0a-7cde-4d28-9f8e-9d3a7604f15c.torrent",
           "episodes": []
         },
         {
@@ -4109,7 +4109,7 @@
           ],
           "year": 2016,
           "season_number": 2,
-          "torrent": "torrents/88121a1c-279b-4d55-84a7-17dad9a025e2.torrent",
+          "torrent": "torrents/26e68743-4d27-469c-a090-83d7c71548ce.torrent",
           "episodes": []
         }
       ]
@@ -4144,7 +4144,7 @@
         "kinopoisk": 7.0
       },
       "poster": "assets/39559d24-7720-402b-a0c6-0413b13be290_poster.jpg",
-      "torrent": "torrents/38632c42-3a3d-421e-97af-b1a2a83ec562.torrent",
+      "torrent": "torrents/c7a49a0f-809e-479e-a1d0-9452b4074797.torrent",
       "seasons": [
         {
           "type": "season",
@@ -4168,7 +4168,7 @@
           ],
           "year": 2023,
           "season_number": 1,
-          "torrent": "torrents/38632c42-3a3d-421e-97af-b1a2a83ec562.torrent",
+          "torrent": "torrents/c7a49a0f-809e-479e-a1d0-9452b4074797.torrent",
           "episodes": []
         }
       ]
@@ -4227,7 +4227,7 @@
           ],
           "year": 2019,
           "season_number": 1,
-          "torrent": "torrents/c5066b6e-9888-4f73-8bc0-03bc2d027bca.torrent",
+          "torrent": "torrents/6e94c0cc-9386-4155-b417-1b709f15693d.torrent",
           "episodes": []
         },
         {
@@ -4252,7 +4252,7 @@
           ],
           "year": 2020,
           "season_number": 2,
-          "torrent": "torrents/f4b4fcdd-0a65-4dcd-834a-876de44baeda.torrent",
+          "torrent": "torrents/0a6526ec-f3d4-44b0-9ca6-a041aa27e825.torrent",
           "episodes": []
         },
         {
@@ -4277,7 +4277,7 @@
           ],
           "year": 2021,
           "season_number": 3,
-          "torrent": "torrents/203da701-7e62-41c0-b47c-ada3a8f6ac61.torrent",
+          "torrent": "torrents/be6e9d1e-a8ca-458e-ad48-b20b8a0b9cf7.torrent",
           "episodes": []
         },
         {
@@ -4302,7 +4302,7 @@
           ],
           "year": 2022,
           "season_number": 4,
-          "torrent": "torrents/f2627ae9-3a03-4b8b-9a23-6909aac88670.torrent",
+          "torrent": "torrents/939ee39e-ce55-416d-9193-ae5b52a21140.torrent",
           "episodes": []
         },
         {
@@ -4327,7 +4327,7 @@
           ],
           "year": 2023,
           "season_number": 5,
-          "torrent": "torrents/ba665a24-1918-430a-ba05-17d533306d0d.torrent",
+          "torrent": "torrents/76fab0bc-6b2a-4075-9198-068074691caf.torrent",
           "episodes": []
         },
         {
@@ -4352,7 +4352,7 @@
           ],
           "year": 2024,
           "season_number": 6,
-          "torrent": "torrents/3ebc3103-132e-4eba-a62a-f3c5c7934b3a.torrent",
+          "torrent": "torrents/91fd6d58-92a3-4335-93b0-f02a529d5146.torrent",
           "episodes": []
         },
         {
@@ -4377,7 +4377,7 @@
           ],
           "year": 2025,
           "season_number": 7,
-          "torrent": "torrents/fed3e4b4-5979-45f0-9434-455b40396e92.torrent",
+          "torrent": "torrents/bc7118b4-4e88-4c67-9b89-822d23ae1a94.torrent",
           "episodes": []
         }
       ]
@@ -4440,7 +4440,7 @@
           ],
           "year": 2025,
           "season_number": 1,
-          "torrent": "torrents/d4ff47c0-109c-4220-9ea8-93ec22b716d3.torrent",
+          "torrent": "torrents/e49b2740-09ac-4daa-b8ba-9c608fcd8349.torrent",
           "episodes": []
         },
         {
@@ -4467,7 +4467,7 @@
           ],
           "year": 2026,
           "season_number": 2,
-          "torrent": "torrents/b78358c5-ed86-4f8c-871c-e0ee951fdfa3.torrent",
+          "torrent": "torrents/7b3d0be2-3c05-4d25-baec-90b36f415e7d.torrent",
           "episodes": []
         }
       ]
@@ -4503,7 +4503,7 @@
         "kinopoisk": 7.8
       },
       "poster": "assets/5abaf053-a9fb-45d0-8221-bc45d823d1dc_poster.jpg",
-      "torrent": "torrents/5df97983-f4a5-49b1-b600-c850d1faf88e.torrent",
+      "torrent": "torrents/c2a3ff60-4a2a-46d2-80d7-fdd7a7bdbcb8.torrent",
       "seasons": [
         {
           "type": "season",
@@ -4528,7 +4528,7 @@
           ],
           "year": 2018,
           "season_number": 1,
-          "torrent": "torrents/5df97983-f4a5-49b1-b600-c850d1faf88e.torrent",
+          "torrent": "torrents/c2a3ff60-4a2a-46d2-80d7-fdd7a7bdbcb8.torrent",
           "episodes": []
         },
         {
@@ -4554,7 +4554,7 @@
           ],
           "year": 2021,
           "season_number": 2,
-          "torrent": "torrents/5df97983-f4a5-49b1-b600-c850d1faf88e.torrent",
+          "torrent": "torrents/c2a3ff60-4a2a-46d2-80d7-fdd7a7bdbcb8.torrent",
           "episodes": []
         },
         {
@@ -4580,7 +4580,7 @@
           ],
           "year": 2022,
           "season_number": 3,
-          "torrent": "torrents/5df97983-f4a5-49b1-b600-c850d1faf88e.torrent",
+          "torrent": "torrents/c2a3ff60-4a2a-46d2-80d7-fdd7a7bdbcb8.torrent",
           "episodes": []
         }
       ]
@@ -4616,7 +4616,7 @@
         "kinopoisk": 6.6
       },
       "poster": "assets/15aa6fd6-f96f-41f8-9c75-832d1183d4b4_poster.jpg",
-      "torrent": "torrents/aa6d804c-8380-4138-bdf8-2b0641c918a8.torrent",
+      "torrent": "torrents/759fa2d2-3f2a-4ccf-b22b-5d781cc581bb.torrent",
       "seasons": [
         {
           "type": "season",
@@ -4641,7 +4641,7 @@
           ],
           "year": 2025,
           "season_number": 1,
-          "torrent": "torrents/aa6d804c-8380-4138-bdf8-2b0641c918a8.torrent",
+          "torrent": "torrents/759fa2d2-3f2a-4ccf-b22b-5d781cc581bb.torrent",
           "episodes": []
         }
       ]
@@ -4702,7 +4702,7 @@
           ],
           "year": 2022,
           "season_number": 1,
-          "torrent": "torrents/d682830c-9654-4509-8585-bc481da58a5c.torrent",
+          "torrent": "torrents/5b80f8ef-6eca-4b6d-a8a5-92b935308868.torrent",
           "episodes": []
         },
         {
@@ -4728,7 +4728,7 @@
           ],
           "year": 2024,
           "season_number": 2,
-          "torrent": "torrents/c5a85e94-47b2-40b6-8e34-a31737e3572c.torrent",
+          "torrent": "torrents/ed076342-f89c-4cea-a3a4-8b9b3c0f418c.torrent",
           "episodes": []
         },
         {
@@ -4754,7 +4754,341 @@
           ],
           "year": 2025,
           "season_number": 3,
-          "torrent": "torrents/df350f6a-c928-4f6d-ba42-2b85db628b22.torrent",
+          "torrent": "torrents/1fbc739f-6be4-408f-9013-568406f92eef.torrent",
+          "episodes": []
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "9ce8ec84-16c8-428c-a212-8ea9817340d9",
+      "titles": {
+        "en": "Мосгаз",
+        "ru": null,
+        "original": ""
+      },
+      "descriptions": {
+        "en": "1962 год. Москва. Владимир Ионесян, по кличке Мосгаз, стал первым официально признанным серийным маньяком в Советском Союзе. Его кровавые деяния навсегда вошли в историю криминалистики, а его прозвищем мамы пугали детей.\r\n\r\nПредставляясь работником Мосгаза, маньяк свободно проникал в квартиры людей, выбирал жертву и оценивал благосостояние хозяев квартир. Что двигало преступником: жажда наживы, несчастная любовь или болезненное стремление убивать?",
+        "ru": null,
+        "original": null
+      },
+      "genres": [
+        "детектив",
+        "криминал"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "year": 2012,
+      "external_ids": {
+        "imdb": null,
+        "kinopoisk": "687929",
+        "tmdb": null
+      },
+      "ratings": {
+        "kinopoisk": 7.4
+      },
+      "poster": "assets/9ce8ec84-16c8-428c-a212-8ea9817340d9_poster.jpg",
+      "torrent": "torrents/8fbdb8bd-58ab-4a24-9a95-eb6ac9ac68c8.torrent",
+      "seasons": [
+        {
+          "type": "season",
+          "id": "9ce8ec84-16c8-428c-a212-8ea9817340d9-s1",
+          "titles": {
+            "en": "Мосгаз",
+            "ru": null,
+            "original": ""
+          },
+          "descriptions": {
+            "en": "1962 год. Москва. Владимир Ионесян, по кличке Мосгаз, стал первым официально признанным серийным маньяком в Советском Союзе. Его кровавые деяния навсегда вошли в историю криминалистики, а его прозвищем мамы пугали детей.\r\n\r\nПредставляясь работником Мосгаза, маньяк свободно проникал в квартиры людей, выбирал жертву и оценивал благосостояние хозяев квартир. Что двигало преступником: жажда наживы, несчастная любовь или болезненное стремление убивать?",
+            "ru": null,
+            "original": null
+          },
+          "genres": [
+            "детектив",
+            "криминал"
+          ],
+          "countries": [
+            "Россия"
+          ],
+          "year": 2012,
+          "season_number": 1,
+          "torrent": "torrents/8fbdb8bd-58ab-4a24-9a95-eb6ac9ac68c8.torrent",
+          "episodes": []
+        },
+        {
+          "type": "season",
+          "id": "9ce8ec84-16c8-428c-a212-8ea9817340d9-s2",
+          "titles": {
+            "en": "Мосгаз",
+            "ru": null,
+            "original": ""
+          },
+          "descriptions": {
+            "en": "1962 год. Москва. Владимир Ионесян, по кличке Мосгаз, стал первым официально признанным серийным маньяком в Советском Союзе. Его кровавые деяния навсегда вошли в историю криминалистики, а его прозвищем мамы пугали детей.\r\n\r\nПредставляясь работником Мосгаза, маньяк свободно проникал в квартиры людей, выбирал жертву и оценивал благосостояние хозяев квартир. Что двигало преступником: жажда наживы, несчастная любовь или болезненное стремление убивать?",
+            "ru": null,
+            "original": null
+          },
+          "genres": [
+            "детектив",
+            "криминал"
+          ],
+          "countries": [
+            "Россия"
+          ],
+          "year": 2015,
+          "season_number": 2,
+          "torrent": "torrents/8fbdb8bd-58ab-4a24-9a95-eb6ac9ac68c8.torrent",
+          "episodes": []
+        },
+        {
+          "type": "season",
+          "id": "9ce8ec84-16c8-428c-a212-8ea9817340d9-s3",
+          "titles": {
+            "en": "Мосгаз",
+            "ru": null,
+            "original": ""
+          },
+          "descriptions": {
+            "en": "1962 год. Москва. Владимир Ионесян, по кличке Мосгаз, стал первым официально признанным серийным маньяком в Советском Союзе. Его кровавые деяния навсегда вошли в историю криминалистики, а его прозвищем мамы пугали детей.\r\n\r\nПредставляясь работником Мосгаза, маньяк свободно проникал в квартиры людей, выбирал жертву и оценивал благосостояние хозяев квартир. Что двигало преступником: жажда наживы, несчастная любовь или болезненное стремление убивать?",
+            "ru": null,
+            "original": null
+          },
+          "genres": [
+            "детектив",
+            "криминал"
+          ],
+          "countries": [
+            "Россия"
+          ],
+          "year": 2015,
+          "season_number": 3,
+          "torrent": "torrents/8fbdb8bd-58ab-4a24-9a95-eb6ac9ac68c8.torrent",
+          "episodes": []
+        },
+        {
+          "type": "season",
+          "id": "9ce8ec84-16c8-428c-a212-8ea9817340d9-s4",
+          "titles": {
+            "en": "Мосгаз",
+            "ru": null,
+            "original": ""
+          },
+          "descriptions": {
+            "en": "1962 год. Москва. Владимир Ионесян, по кличке Мосгаз, стал первым официально признанным серийным маньяком в Советском Союзе. Его кровавые деяния навсегда вошли в историю криминалистики, а его прозвищем мамы пугали детей.\r\n\r\nПредставляясь работником Мосгаза, маньяк свободно проникал в квартиры людей, выбирал жертву и оценивал благосостояние хозяев квартир. Что двигало преступником: жажда наживы, несчастная любовь или болезненное стремление убивать?",
+            "ru": null,
+            "original": null
+          },
+          "genres": [
+            "детектив",
+            "криминал"
+          ],
+          "countries": [
+            "Россия"
+          ],
+          "year": 2016,
+          "season_number": 4,
+          "torrent": "torrents/8fbdb8bd-58ab-4a24-9a95-eb6ac9ac68c8.torrent",
+          "episodes": []
+        },
+        {
+          "type": "season",
+          "id": "9ce8ec84-16c8-428c-a212-8ea9817340d9-s5",
+          "titles": {
+            "en": "Мосгаз",
+            "ru": null,
+            "original": ""
+          },
+          "descriptions": {
+            "en": "1962 год. Москва. Владимир Ионесян, по кличке Мосгаз, стал первым официально признанным серийным маньяком в Советском Союзе. Его кровавые деяния навсегда вошли в историю криминалистики, а его прозвищем мамы пугали детей.\r\n\r\nПредставляясь работником Мосгаза, маньяк свободно проникал в квартиры людей, выбирал жертву и оценивал благосостояние хозяев квартир. Что двигало преступником: жажда наживы, несчастная любовь или болезненное стремление убивать?",
+            "ru": null,
+            "original": null
+          },
+          "genres": [
+            "детектив",
+            "криминал"
+          ],
+          "countries": [
+            "Россия"
+          ],
+          "year": 2018,
+          "season_number": 5,
+          "torrent": "torrents/8fbdb8bd-58ab-4a24-9a95-eb6ac9ac68c8.torrent",
+          "episodes": []
+        },
+        {
+          "type": "season",
+          "id": "9ce8ec84-16c8-428c-a212-8ea9817340d9-s6",
+          "titles": {
+            "en": "Мосгаз",
+            "ru": null,
+            "original": ""
+          },
+          "descriptions": {
+            "en": "1962 год. Москва. Владимир Ионесян, по кличке Мосгаз, стал первым официально признанным серийным маньяком в Советском Союзе. Его кровавые деяния навсегда вошли в историю криминалистики, а его прозвищем мамы пугали детей.\r\n\r\nПредставляясь работником Мосгаза, маньяк свободно проникал в квартиры людей, выбирал жертву и оценивал благосостояние хозяев квартир. Что двигало преступником: жажда наживы, несчастная любовь или болезненное стремление убивать?",
+            "ru": null,
+            "original": null
+          },
+          "genres": [
+            "детектив",
+            "криминал"
+          ],
+          "countries": [
+            "Россия"
+          ],
+          "year": 2019,
+          "season_number": 6,
+          "torrent": "torrents/8fbdb8bd-58ab-4a24-9a95-eb6ac9ac68c8.torrent",
+          "episodes": []
+        },
+        {
+          "type": "season",
+          "id": "9ce8ec84-16c8-428c-a212-8ea9817340d9-s7",
+          "titles": {
+            "en": "Мосгаз",
+            "ru": null,
+            "original": ""
+          },
+          "descriptions": {
+            "en": "1962 год. Москва. Владимир Ионесян, по кличке Мосгаз, стал первым официально признанным серийным маньяком в Советском Союзе. Его кровавые деяния навсегда вошли в историю криминалистики, а его прозвищем мамы пугали детей.\r\n\r\nПредставляясь работником Мосгаза, маньяк свободно проникал в квартиры людей, выбирал жертву и оценивал благосостояние хозяев квартир. Что двигало преступником: жажда наживы, несчастная любовь или болезненное стремление убивать?",
+            "ru": null,
+            "original": null
+          },
+          "genres": [
+            "детектив",
+            "криминал"
+          ],
+          "countries": [
+            "Россия"
+          ],
+          "year": 2020,
+          "season_number": 7,
+          "torrent": "torrents/8fbdb8bd-58ab-4a24-9a95-eb6ac9ac68c8.torrent",
+          "episodes": []
+        },
+        {
+          "type": "season",
+          "id": "9ce8ec84-16c8-428c-a212-8ea9817340d9-s8",
+          "titles": {
+            "en": "Мосгаз",
+            "ru": null,
+            "original": ""
+          },
+          "descriptions": {
+            "en": "1962 год. Москва. Владимир Ионесян, по кличке Мосгаз, стал первым официально признанным серийным маньяком в Советском Союзе. Его кровавые деяния навсегда вошли в историю криминалистики, а его прозвищем мамы пугали детей.\r\n\r\nПредставляясь работником Мосгаза, маньяк свободно проникал в квартиры людей, выбирал жертву и оценивал благосостояние хозяев квартир. Что двигало преступником: жажда наживы, несчастная любовь или болезненное стремление убивать?",
+            "ru": null,
+            "original": null
+          },
+          "genres": [
+            "детектив",
+            "криминал"
+          ],
+          "countries": [
+            "Россия"
+          ],
+          "year": 2021,
+          "season_number": 8,
+          "torrent": "torrents/8fbdb8bd-58ab-4a24-9a95-eb6ac9ac68c8.torrent",
+          "episodes": []
+        },
+        {
+          "type": "season",
+          "id": "9ce8ec84-16c8-428c-a212-8ea9817340d9-s9",
+          "titles": {
+            "en": "Мосгаз",
+            "ru": null,
+            "original": ""
+          },
+          "descriptions": {
+            "en": "1962 год. Москва. Владимир Ионесян, по кличке Мосгаз, стал первым официально признанным серийным маньяком в Советском Союзе. Его кровавые деяния навсегда вошли в историю криминалистики, а его прозвищем мамы пугали детей.\r\n\r\nПредставляясь работником Мосгаза, маньяк свободно проникал в квартиры людей, выбирал жертву и оценивал благосостояние хозяев квартир. Что двигало преступником: жажда наживы, несчастная любовь или болезненное стремление убивать?",
+            "ru": null,
+            "original": null
+          },
+          "genres": [
+            "детектив",
+            "криминал"
+          ],
+          "countries": [
+            "Россия"
+          ],
+          "year": 2023,
+          "season_number": 9,
+          "torrent": "torrents/8fbdb8bd-58ab-4a24-9a95-eb6ac9ac68c8.torrent",
+          "episodes": []
+        },
+        {
+          "type": "season",
+          "id": "9ce8ec84-16c8-428c-a212-8ea9817340d9-s10",
+          "titles": {
+            "en": "Мосгаз",
+            "ru": null,
+            "original": ""
+          },
+          "descriptions": {
+            "en": "1962 год. Москва. Владимир Ионесян, по кличке Мосгаз, стал первым официально признанным серийным маньяком в Советском Союзе. Его кровавые деяния навсегда вошли в историю криминалистики, а его прозвищем мамы пугали детей.\r\n\r\nПредставляясь работником Мосгаза, маньяк свободно проникал в квартиры людей, выбирал жертву и оценивал благосостояние хозяев квартир. Что двигало преступником: жажда наживы, несчастная любовь или болезненное стремление убивать?",
+            "ru": null,
+            "original": null
+          },
+          "genres": [
+            "детектив",
+            "криминал"
+          ],
+          "countries": [
+            "Россия"
+          ],
+          "year": 2024,
+          "season_number": 10,
+          "torrent": "torrents/8fbdb8bd-58ab-4a24-9a95-eb6ac9ac68c8.torrent",
+          "episodes": []
+        },
+        {
+          "type": "season",
+          "id": "9ce8ec84-16c8-428c-a212-8ea9817340d9-s11",
+          "titles": {
+            "en": "Мосгаз",
+            "ru": null,
+            "original": ""
+          },
+          "descriptions": {
+            "en": "1962 год. Москва. Владимир Ионесян, по кличке Мосгаз, стал первым официально признанным серийным маньяком в Советском Союзе. Его кровавые деяния навсегда вошли в историю криминалистики, а его прозвищем мамы пугали детей.\r\n\r\nПредставляясь работником Мосгаза, маньяк свободно проникал в квартиры людей, выбирал жертву и оценивал благосостояние хозяев квартир. Что двигало преступником: жажда наживы, несчастная любовь или болезненное стремление убивать?",
+            "ru": null,
+            "original": null
+          },
+          "genres": [
+            "детектив",
+            "криминал"
+          ],
+          "countries": [
+            "Россия"
+          ],
+          "year": 2025,
+          "season_number": 11,
+          "torrent": "torrents/8fbdb8bd-58ab-4a24-9a95-eb6ac9ac68c8.torrent",
+          "episodes": []
+        },
+        {
+          "type": "season",
+          "id": "9ce8ec84-16c8-428c-a212-8ea9817340d9-s12",
+          "titles": {
+            "en": "Мосгаз",
+            "ru": null,
+            "original": ""
+          },
+          "descriptions": {
+            "en": "1962 год. Москва. Владимир Ионесян, по кличке Мосгаз, стал первым официально признанным серийным маньяком в Советском Союзе. Его кровавые деяния навсегда вошли в историю криминалистики, а его прозвищем мамы пугали детей.\r\n\r\nПредставляясь работником Мосгаза, маньяк свободно проникал в квартиры людей, выбирал жертву и оценивал благосостояние хозяев квартир. Что двигало преступником: жажда наживы, несчастная любовь или болезненное стремление убивать?",
+            "ru": null,
+            "original": null
+          },
+          "genres": [
+            "детектив",
+            "криминал"
+          ],
+          "countries": [
+            "Россия"
+          ],
+          "year": 2026,
+          "season_number": 12,
+          "torrent": "torrents/8fbdb8bd-58ab-4a24-9a95-eb6ac9ac68c8.torrent",
           "episodes": []
         }
       ]
