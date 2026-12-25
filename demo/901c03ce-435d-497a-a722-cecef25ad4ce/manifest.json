@@ -13,7 +13,7 @@
   "poster": null,
   "backdrop": null,
   "external_url": null,
-  "updated_at": "2026-11-24T15:24:24.028317200+00:00",
+  "updated_at": "2026-12-25T08:54:50.480083900+00:00",
   "items": [
     {
       "type": "movie",
@@ -4619,6 +4619,238 @@
         "subtitles": []
       },
       "poster": "assets/702b0e55-1b85-47cd-b0e9-7119410f0255_poster.jpg"
+    },
+    {
+      "type": "movie",
+      "id": "f3a22779-6f38-455c-88c4-d6a0d8adc8c3",
+      "titles": {
+        "en": "Собачье сердце",
+        "ru": null,
+        "original": "New Movie"
+      },
+      "descriptions": {
+        "en": "Москва, 1924 год. В результате одного из сложнейших опытов профессор Филипп Филиппович Преображенский делает потрясающее открытие: после пересадки гипофиза человека пёс Шарик начинает приобретать человеческие черты. Сенсационная новость мгновенно разлетается по Москве и приносит мировому светилу очередную порцию признания. Однако радость оказывается недолгой: вопрос, что из Шарика — то есть гражданина Шарикова — может получиться «высокая психическая личность», очень быстро становится под сомнение.",
+        "ru": null,
+        "original": null
+      },
+      "genres": [
+        "драма",
+        "комедия",
+        "фантастика"
+      ],
+      "countries": [
+        "СССР"
+      ],
+      "year": 1988,
+      "external_ids": {
+        "imdb": null,
+        "kinopoisk": "77335",
+        "tmdb": null
+      },
+      "ratings": {
+        "kinopoisk": 8.5
+      },
+      "filename": "Sobache.serdtse.1988.BDRip.AVC.mkv",
+      "torrent": "torrents/f3a22779-6f38-455c-88c4-d6a0d8adc8c3.torrent",
+      "size": 1562805369,
+      "media": {
+        "duration": 0,
+        "video": {
+          "codec": "unknown",
+          "resolution": "unknown",
+          "fps": 0.0,
+          "bitrate": null
+        },
+        "audio": [],
+        "subtitles": []
+      },
+      "poster": "assets/f3a22779-6f38-455c-88c4-d6a0d8adc8c3_poster.jpg"
+    },
+    {
+      "type": "movie",
+      "id": "6f4a22d1-6a6a-4074-8feb-5dbc2639348f",
+      "titles": {
+        "en": "Свадьба в Малиновке",
+        "ru": null,
+        "original": "New Movie"
+      },
+      "descriptions": {
+        "en": "Идёт гражданская война. В украинской деревне то и дело меняется власть. Чтобы разделаться с бандой головорезов, красный командир уговаривает девушку Яринку разыграть её свадьбу с атаманом...",
+        "ru": null,
+        "original": null
+      },
+      "genres": [
+        "мюзикл",
+        "комедия",
+        "военный"
+      ],
+      "countries": [
+        "СССР"
+      ],
+      "year": 1967,
+      "external_ids": {
+        "imdb": null,
+        "kinopoisk": "44045",
+        "tmdb": null
+      },
+      "ratings": {
+        "kinopoisk": 8.3
+      },
+      "filename": "Svadba_V_Malinovke_1967_BDRip_H.O.G..avi",
+      "torrent": "torrents/6f4a22d1-6a6a-4074-8feb-5dbc2639348f.torrent",
+      "size": 1564209152,
+      "media": {
+        "duration": 0,
+        "video": {
+          "codec": "unknown",
+          "resolution": "unknown",
+          "fps": 0.0,
+          "bitrate": null
+        },
+        "audio": [],
+        "subtitles": []
+      },
+      "poster": "assets/6f4a22d1-6a6a-4074-8feb-5dbc2639348f_poster.jpg"
+    },
+    {
+      "type": "movie",
+      "id": "d0d1c155-1cc3-4910-bc90-9495991c59a4",
+      "titles": {
+        "en": "Планета Ка-Пэкс",
+        "ru": null,
+        "original": "New Movie"
+      },
+      "descriptions": {
+        "en": "В Манхэттенский психиатрический институт привозят странного человека в черных очках. Он зовет себя Протом и утверждает, что его родина — далекая планета Ка-Пэкс, откуда он мгновенно перенесся на Землю в луче света. Несмотря на все усилия, опытному доктору Пауэллу не удается разгадать загадку таинственного пациента, который охотно и весьма убедительно доказывает всем свое внеземное происхождение и заранее назначает дату своего возвращения на Ка-Пэкс.",
+        "ru": null,
+        "original": null
+      },
+      "genres": [
+        "фантастика",
+        "драма",
+        "детектив"
+      ],
+      "countries": [
+        "Германия",
+        "США"
+      ],
+      "year": 2001,
+      "external_ids": {
+        "imdb": null,
+        "kinopoisk": "723",
+        "tmdb": null
+      },
+      "ratings": {
+        "kinopoisk": 8.1
+      },
+      "filename": "Planeta.Ka.Peks.2001.HDRip.avi",
+      "torrent": "torrents/d0d1c155-1cc3-4910-bc90-9495991c59a4.torrent",
+      "size": 1566138368,
+      "media": {
+        "duration": 0,
+        "video": {
+          "codec": "unknown",
+          "resolution": "unknown",
+          "fps": 0.0,
+          "bitrate": null
+        },
+        "audio": [],
+        "subtitles": []
+      },
+      "poster": "assets/d0d1c155-1cc3-4910-bc90-9495991c59a4_poster.jpg"
+    },
+    {
+      "type": "movie",
+      "id": "f5414d49-e80f-4f1f-a1d8-b03b9322c203",
+      "titles": {
+        "en": "Чикаго",
+        "ru": null,
+        "original": "New Movie"
+      },
+      "descriptions": {
+        "en": "Рокси Харт мечтает о песнях и танцах и о том, как сравняться с самой Велмой Келли, примадонной водевиля. И Рокси действительно оказывается с Велмой в одном положении, когда несколько очень неправильных шагов приводят обеих на скамью подсудимых.\n\nВ угрюмых стенах тюрьмы Рокси встречает легендарного адвоката Билли Флинна, который соглашается взяться за ее дело. Карьера Рокси резко идет вверх. Но хитроумная мисс Келли приготовила всем большой сюрприз «под занавес»...",
+        "ru": null,
+        "original": null
+      },
+      "genres": [
+        "мюзикл",
+        "комедия",
+        "криминал"
+      ],
+      "countries": [
+        "США",
+        "Германия",
+        "Канада"
+      ],
+      "year": 2002,
+      "external_ids": {
+        "imdb": null,
+        "kinopoisk": "634",
+        "tmdb": null
+      },
+      "ratings": {
+        "kinopoisk": 7.7
+      },
+      "filename": "Chicago",
+      "torrent": "torrents/f5414d49-e80f-4f1f-a1d8-b03b9322c203.torrent",
+      "size": 1565142194,
+      "media": {
+        "duration": 0,
+        "video": {
+          "codec": "unknown",
+          "resolution": "unknown",
+          "fps": 0.0,
+          "bitrate": null
+        },
+        "audio": [],
+        "subtitles": []
+      },
+      "poster": "assets/f5414d49-e80f-4f1f-a1d8-b03b9322c203_poster.jpg"
+    },
+    {
+      "type": "movie",
+      "id": "09efe875-c766-4413-b97d-18ff9f57ee27",
+      "titles": {
+        "en": "Битва моторов",
+        "ru": null,
+        "original": "New Movie"
+      },
+      "descriptions": {
+        "en": "1908 год. Автолюбитель Андрей Нагель находит поддержку у инженера Дмитрия Бондарева. Вместе они собирают команду единомышленников и приступают к разработке автомобиля «Руссо-Балт». Когда проект оказывается под угрозой, Нагель принимает рискованное решение — доказать жизнеспособность их машины в легендарном Ралли Монако. Это шаг, который может поставить крест на проекте «Руссо-Балт».",
+        "ru": null,
+        "original": null
+      },
+      "genres": [
+        "приключения",
+        "драма"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "year": 2026,
+      "external_ids": {
+        "imdb": null,
+        "kinopoisk": "5505674",
+        "tmdb": null
+      },
+      "ratings": {
+        "kinopoisk": 8.2
+      },
+      "filename": "Битва моторов_2026_WEB-DLRip.avi",
+      "torrent": "torrents/09efe875-c766-4413-b97d-18ff9f57ee27.torrent",
+      "size": 2347323392,
+      "media": {
+        "duration": 0,
+        "video": {
+          "codec": "unknown",
+          "resolution": "unknown",
+          "fps": 0.0,
+          "bitrate": null
+        },
+        "audio": [],
+        "subtitles": []
+      },
+      "poster": "assets/09efe875-c766-4413-b97d-18ff9f57ee27_poster.jpg"
     }
   ]
 }
